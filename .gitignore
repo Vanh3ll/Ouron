@@ -1,0 +1,25 @@
+# Defensive ignore rules so private code, credentials, and notes are never committed
+.env
+.env.*
+*.key
+*.pem
+*.crt
+*.p12
+*.log
+*.sqlite*
+*.db
+*.dump
+*.sql
+*.py
+*.pyc
+__pycache__/
+venv/
+.venv/
+node_modules/
+secrets/
+backups/
+data/
+AGENTS.md
+CLAUDE.md
+.DS_Store
+Thumbs.db
