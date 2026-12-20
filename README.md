@@ -5,7 +5,7 @@
 [![Live Product](https://img.shields.io/badge/Live-ouron.io-047857?style=flat-square)](https://ouron.io)
 [![Pricing](https://img.shields.io/badge/Pricing-ouron.io%2Fpricing-0f172a?style=flat-square)](https://ouron.io/pricing)
 [![Docs](https://img.shields.io/badge/Showcase-Architecture%20%26%20Workflows-2563eb?style=flat-square)](#documentation-hub)
-[![Source](https://img.shields.io/badge/Source-Proprietary%20%2F%20Closed-64748b?style=flat-square)](#source-code--walkthroughs)
+[![Source](https://img.shields.io/badge/Source-Proprietary%20%2F%20All%20Rights%20Reserved-64748b?style=flat-square)](LICENSE)
 
 > **Scope Note:** This repository is a **public product & engineering showcase** containing curated screenshots (synthetic demo data), conceptual architecture diagrams, functional workflows, security posture notes, and standalone illustrative code patterns. Production source code, credentials, infrastructure configs, and proprietary prompt logic are kept private.
 
@@ -120,3 +120,11 @@ For full trust boundaries, domain ER diagrams, and design decisions, see **[docs
 Ouron is an actively operated commercial SaaS platform, so production source code is kept in a private repository.
 
 If you are a recruiter, appraiser, or prospective partner interested in a live product demo or technical walkthrough of select private components, please visit **[ouron.io](https://ouron.io)**.
+
+---
+
+## License & Ownership
+
+**Copyright © 2026 Ouron / [Vanh3ll](https://github.com/Vanh3ll). All rights reserved.**
+
+This repository is proprietary and closed-source — see **[LICENSE](LICENSE)** for full terms. `Vanh3ll` is the creator's public GitHub pseudonym representing the legal owner of Ouron (`https://ouron.io`), whose real identity is kept private and linked privately to the account and product records.
